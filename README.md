@@ -35,7 +35,7 @@ W praktyce posiadanie wyznaczam heurystycznie na podstawie:
 
 ---
 
-## Co pokazuję na overlayu (HUD)
+## HUD
 - znaczniki/łuki pod obiektami (zawodnicy, sędzia),
 - bieżące liczniki posiadania (czas lub %),
 - wskaźniki „dominacji terytorialnej” / metryki stref (w planie / częściowo).
